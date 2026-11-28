@@ -12,9 +12,9 @@ class FontRenderer;
 
 namespace espgui {
 
-int16_t renderRichText(
+int renderRichText(
     TftInterface &tft, std::string_view str, int32_t poX, int32_t poY, uint16_t color, uint16_t bgcolor, uint8_t font);
-int16_t renderRichText(TftInterface &tft,
+int renderRichText(TftInterface &tft,
                        FontRenderer &fontRenderer,
                        std::string_view str,
                        int32_t poX,

@@ -12,7 +12,7 @@
 
 namespace espgui {
 
-int16_t renderRichText(TftInterface &tft,
+int renderRichText(TftInterface &tft,
                        const std::string_view str,
                        const int32_t poX,
                        const int32_t poY,
@@ -24,7 +24,7 @@ int16_t renderRichText(TftInterface &tft,
     return renderRichText(tft, fontRenderer, str, poX, poY, color, bgcolor, font);
 }
 
-int16_t renderRichText(TftInterface &tft,
+int renderRichText(TftInterface &tft,
                        FontRenderer &fontRenderer,
                        std::string_view str,
                        int32_t poX,
@@ -40,7 +40,7 @@ int16_t renderRichText(TftInterface &tft,
     const uint16_t oldColor = color;
     const uint8_t oldFont = font;
 
-    int16_t width{};
+    int width{};
 
     const auto drawString = [&tft, &fontRenderer, &poX, &poY, &color, &bgcolor, &font, &width, &fontHeight,
                              &oldFont](const std::string_view string) {

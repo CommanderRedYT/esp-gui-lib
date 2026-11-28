@@ -8,7 +8,7 @@
 #include "tftinterface.h"
 
 namespace espgui {
-Label::Label(int x, int y) : m_x{x}, m_y{y}
+Label::Label(const int x, const int y) : m_x{x}, m_y{y}
 {
 }
 
